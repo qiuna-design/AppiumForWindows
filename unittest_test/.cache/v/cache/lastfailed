@@ -1,0 +1,4 @@
+{
+  "mystudent_test.py::TestStudent::test_invalid": true, 
+  "test_password_1.py::PasswordTestCase::test_week_password": true
+}

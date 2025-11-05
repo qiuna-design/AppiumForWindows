@@ -1,0 +1,96 @@
+[2019-01-29 17:33:01,266] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:33:01,266] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:33:01,266] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:33:01,266] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:33:01,266] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:34:41,265] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:34:41,265] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:34:41,265] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:34:41,265] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:34:41,265] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-01-29 17:36:13,634] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:36:13,634] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:36:13,634] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:36:13,634] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:36:13,634] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,055] BasePage.py->send_keys line:81 [INFO]<Page.LoginPage.LoginPage object at 0x000000000655FEB8> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:36:26,062] LoginPage.py->set_username line:50 [INFO]用户名输入成功
+[2019-01-29 17:39:01,355] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:39:01,355] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:39:01,355] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:39:01,355] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:39:01,355] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:41:34,484] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:41:34,484] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:41:34,484] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:41:34,484] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:41:34,484] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:05,052] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x000000000555CEB8> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-29 17:43:57,437] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:43:57,437] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:43:57,437] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:43:57,437] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:43:57,437] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,967] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005C18EB8> 页面中未能找到 ('com.happycfc.finance:id / custom_passwdBtn',) 元素
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:45:49,973] BasePage.py->find_id line:37 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-29 17:47:49,177] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:47:49,177] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:47:49,177] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:47:49,177] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:47:49,177] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:53:05,313] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:53:05,313] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:53:05,313] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:53:05,313] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:53:05,313] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:56:03,772] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:56:03,772] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:56:03,772] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:56:03,772] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:56:03,772] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:57:42,433] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:57:42,433] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:57:42,433] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:57:42,433] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 17:57:42,433] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:00:24,766] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:00:24,766] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:00:24,766] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:00:24,766] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:00:24,766] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:05:13,454] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:05:13,454] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:05:13,454] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:05:13,454] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-29 18:05:13,454] driver.py->connect line:39 [INFO]appium 启动成功

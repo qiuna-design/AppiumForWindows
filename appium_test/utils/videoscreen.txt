@@ -1,0 +1,12 @@
+videoscreen文件---实现自动登录微信，批量上传视频功能
+
+1、封装连接函数connect()，对Desired Capabilities的配置，灵活连接不同设备
+2、封装等待函数，包括强制等待函数waitFor()、隐式等待函数implicit_for_wait、显示等待函数wait_driver、等待加载元素，可以同时等待多个元素wait_get_element_by_id
+3、封装登录类函数Login，封装微信登录方法
+4、封装截图函数getScreenShot、获取时间戳函数getTime
+5、封装上传视频函数uploadVideo、获取video列表函数getVideoList
+
+videoscreen_test文件---实现对videoscreen微信登录的测试，并生成HTML报告
+
+1、自动化测试框架unittest
+2、生成HTML报告库HTMLTestRunner

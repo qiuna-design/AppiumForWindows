@@ -1,0 +1,55 @@
+[2019-01-24 19:11:11,114] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-24 19:11:11,114] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-24 19:11:11,114] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-24 19:11:11,114] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-24 19:11:11,114] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-24 20:01:13,957] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:01:13,957] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:01:13,957] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:01:13,957] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:01:13,957] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:04:48,700] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:04:48,700] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:04:48,700] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:04:48,700] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:04:48,700] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:06:46,285] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:06:46,285] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:06:46,285] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:06:46,285] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:06:46,285] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:07,381] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:07,381] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:07,381] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:07,381] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:07,381] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-24 20:08:38,431] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:08:38,431] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:08:38,431] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:08:38,431] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:08:38,431] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:09:29,931] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:09:29,931] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:09:29,931] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:09:29,931] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:09:29,931] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:10:44,216] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:10:44,216] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:10:44,216] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:10:44,216] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-24 20:10:44,216] BasePage.py->find_id line:32 [ERROR]异常原因 [ Message: 
+ ]

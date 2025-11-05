@@ -1,0 +1,8 @@
+{
+  "android_complex.py::ComplexAndroidTests::test_find_elements": true, 
+  "android_gestures_sauce.py": true, 
+  "android_simple.py::SimpleAndroidTests::test_find_elements": true, 
+  "android_simple.py::SimpleAndroidTests::test_simple_actions": true, 
+  "ios_simple.py::SimpleIOSTests::test_scroll": true, 
+  "ios_simple.py::SimpleIOSTests::test_ui_computation": true
+}

@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fa8f0889-26f1-4d90-98c2-387f0063c3aa" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="TRACKING_ENABLED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileEditorManager">
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
+      <file leaf-file-name="videoscreen_test.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/videoscreen_test.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="720">
+              <caret line="24" selection-start-line="24" selection-end-line="24" />
+              <folding>
+                <element signature="e#16#31#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="videoscreen.py" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/utils/videoscreen.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="-1950">
+              <caret line="4" column="11" lean-forward="true" selection-start-line="4" selection-start-column="11" selection-end-line="4" selection-end-column="11" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="hola_100test.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/utils/hola_100test.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="360">
+              <caret line="12" column="47" selection-start-line="12" selection-start-column="35" selection-end-line="12" selection-end-column="47" />
+              <folding>
+                <element signature="e#14#42#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="happycfc.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/happycfc.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="-930">
+              <caret line="2" column="13" selection-start-line="2" selection-start-column="5" selection-end-line="2" selection-end-column="13" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="swipe.py" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/utils/swipe.py">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="519">
+              <caret line="37" column="22" selection-start-line="37" selection-start-column="22" selection-end-line="37" selection-end-column="22" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>swipeup</find>
+      <find>getsize</find>
+      <find>testconnect</find>
+      <find>testswipe</find>
+      <find>screen</find>
+      <find>wx</find>
+      <find>driver</find>
+      <find>thirdlogin</find>
+      <find>login</find>
+      <find>test_connect</find>
+      <find>swipe</find>
+      <find>wait1</find>
+      <find>wait</find>
+    </findStrings>
+  </component>
+  <component name="IdeDocumentHistory">
+    <option name="CHANGED_PATHS">
+      <list>
+        <option value="$PROJECT_DIR$/testcase/testSwipe.py" />
+        <option value="$PROJECT_DIR$/utils/connectConfig.py" />
+        <option value="$PROJECT_DIR$/testcase/testConnect.py" />
+        <option value="$PROJECT_DIR$/testcase/testScreenshot.py" />
+        <option value="$PROJECT_DIR$/qihoo360.py" />
+        <option value="$PROJECT_DIR$/utils/wx_login.py" />
+        <option value="$PROJECT_DIR$/utils/testConnect.py" />
+        <option value="$PROJECT_DIR$/utils/qihoo360.py" />
+        <option value="$PROJECT_DIR$/utils/thirdlogin.py" />
+        <option value="$PROJECT_DIR$/testcase/screenshot.py" />
+        <option value="$PROJECT_DIR$/testcase/connect.py" />
+        <option value="$PROJECT_DIR$/testcase/testThirdlogin.py" />
+        <option value="$PROJECT_DIR$/testcase/thirdlogin.py" />
+        <option value="$PROJECT_DIR$/testcase/swipe.py" />
+        <option value="$PROJECT_DIR$/testcase/qihoo360.py" />
+        <option value="$PROJECT_DIR$/utils/test_videoscreen.py" />
+        <option value="$PROJECT_DIR$/utils/videoscreen.py" />
+        <option value="$PROJECT_DIR$/videoscreen_test.py" />
+        <option value="$PROJECT_DIR$/utils/swipe.py" />
+        <option value="$PROJECT_DIR$/utils/hola_100test.py" />
+        <option value="$PROJECT_DIR$/happycfc.py" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectFrameBounds" extendedState="7">
+    <option name="x" value="44" />
+    <option name="y" value="54" />
+    <option name="width" value="1140" />
+    <option name="height" value="788" />
+  </component>
+  <component name="ProjectView">
+    <navigator proportions="" version="1">
+      <foldersAlwaysOnTop value="true" />
+    </navigator>
+    <panes>
+      <pane id="Scope" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="appium_test" type="b2602c69:ProjectViewProjectNode" />
+              <item name="appium_test" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="PropertiesComponent">
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../happycfc_test" />
+    <property name="settings.editor.selected.configurable" value="project.scopes" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\python_workspace\AppiumForWindows\appium_test\utils" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager" selected="Python.happycfc">
+    <configuration name="happycfc" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/happycfc.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+    </configuration>
+    <configuration name="hola_100test" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/utils" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/utils/hola_100test.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+    </configuration>
+    <configuration name="qihoo360" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/qihoo360.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="py.test">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
+    <configuration name="py.test in qihoo360.py (1)" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/testcase" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/testcase/qihoo360.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
+    <configuration name="py.test in qihoo360.py" type="tests" factoryName="py.test" nameIsGenerated="true">
+      <module name="appium_test" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/qihoo360.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
+    <list>
+      <item itemvalue="Python tests.py.test in qihoo360.py" />
+      <item itemvalue="Python.qihoo360" />
+      <item itemvalue="Python tests.py.test in qihoo360.py (1)" />
+      <item itemvalue="Python.hola_100test" />
+      <item itemvalue="Python.happycfc" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.happycfc" />
+        <item itemvalue="Python.hola_100test" />
+        <item itemvalue="Python tests.py.test in qihoo360.py (1)" />
+        <item itemvalue="Python.qihoo360" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fa8f0889-26f1-4d90-98c2-387f0063c3aa" name="Default" comment="" />
+      <created>1511349434747</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1511349434747</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TestHistory">
+    <history-entry file="py_test_in_qihoo360_py - 2017.11.30 at 18h 07m 31s.xml">
+      <configuration name="py.test in qihoo360.py" configurationId="tests" />
+    </history-entry>
+    <history-entry file="py_test_in_qihoo360_py - 2017.11.30 at 18h 10m 39s.xml">
+      <configuration name="py.test in qihoo360.py" configurationId="tests" />
+    </history-entry>
+    <history-entry file="py_test_in_qihoo360_py - 2017.11.30 at 18h 12m 26s.xml">
+      <configuration name="py.test in qihoo360.py" configurationId="tests" />
+    </history-entry>
+    <history-entry file="py_test_in_qihoo360_py_(1) - 2017.12.19 at 12h 17m 52s.xml">
+      <configuration name="py.test in qihoo360.py (1)" configurationId="tests" />
+    </history-entry>
+    <history-entry file="py_test_in_qihoo360_py_(1) - 2017.12.19 at 12h 23m 17s.xml">
+      <configuration name="py.test in qihoo360.py (1)" configurationId="tests" />
+    </history-entry>
+    <history-entry file="py_test_in_qihoo360_py_(1) - 2017.12.19 at 12h 23m 25s.xml">
+      <configuration name="py.test in qihoo360.py (1)" configurationId="tests" />
+    </history-entry>
+  </component>
+  <component name="ToolWindowManager">
+    <frame x="-8" y="-8" width="1382" height="744" extended-state="7" />
+    <editor active="true" />
+    <layout>
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.17057101" />
+      <window_info anchor="bottom" id="TODO" order="6" />
+      <window_info anchor="bottom" id="Event Log" order="7" side_tool="true" />
+      <window_info anchor="bottom" id="Run" order="2" weight="0.3399123" />
+      <window_info anchor="bottom" id="Version Control" order="10" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Python Console" order="8" />
+      <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Terminal" order="9" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.42982456" />
+      <window_info id="Favorites" order="2" side_tool="true" />
+      <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
+      <window_info anchor="right" id="Commander" order="0" weight="0.4" />
+      <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
+      <window_info anchor="right" id="Data View" order="3" />
+      <window_info anchor="bottom" id="Message" order="0" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
+      <window_info anchor="bottom" id="Find" order="1" visible="true" weight="0.24671052" />
+    </layout>
+  </component>
+  <component name="VcsContentAnnotationSettings">
+    <option name="myLimit" value="2678400000" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/utils/hola_100test.py</url>
+          <line>40</line>
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+      </breakpoints>
+      <default-breakpoints>
+        <breakpoint type="python-exception">
+          <properties notifyOnTerminate="true" exception="BaseException">
+            <option name="notifyOnTerminate" value="true" />
+          </properties>
+        </breakpoint>
+      </default-breakpoints>
+      <option name="time" value="14" />
+    </breakpoint-manager>
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/testcase/testThirdlogin.py" />
+    <entry file="file://$PROJECT_DIR$/utils/connect.py">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/remote/webdriver.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/_pytest/capture.py" />
+    <entry file="file://$PROJECT_DIR$/utils/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/html_testrunner.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testConnect.py" />
+    <entry file="file://$PROJECT_DIR$/utils/thirdlogin.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="198">
+          <caret line="9" column="23" lean-forward="true" selection-start-line="9" selection-start-column="23" selection-end-line="9" selection-end-column="23" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/testcase/testThirdlogin.py" />
+    <entry file="file://$PROJECT_DIR$/utils/connect.py">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/remote/webdriver.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/_pytest/capture.py" />
+    <entry file="file://$PROJECT_DIR$/utils/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/html_testrunner.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testConnect.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testScreenshot.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testSwipe.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/utils/connectConfig.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testConfig.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testSwipe.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testScreenshot.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/_pytest/capture.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/remote/webdriver.py" />
+    <entry file="file://$PROJECT_DIR$/utils/wx_login.py" />
+    <entry file="file://$PROJECT_DIR$/utils/testConnect.py" />
+    <entry file="file://$PROJECT_DIR$/utils/thirdlogin.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="198">
+          <caret line="9" column="23" lean-forward="true" selection-start-line="9" selection-start-column="23" selection-end-line="9" selection-end-column="23" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/utils/connect.py">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/utils/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testConnect.py" />
+    <entry file="file://$PROJECT_DIR$/html_testrunner.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/screenshot.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/testThirdlogin.py" />
+    <entry file="file://$PROJECT_DIR$/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/swipe.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/thirdlogin.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/connect.py" />
+    <entry file="file://$PROJECT_DIR$/testcase/qihoo360.py" />
+    <entry file="file://$PROJECT_DIR$/utils/test_videoscreen.py" />
+    <entry file="file://$PROJECT_DIR$/test.py">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/remote/webelement.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/support/wait.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/selenium/webdriver/remote/errorhandler.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/appium/webdriver/errorhandler.py" />
+    <entry file="file://E:/Python27/Lib/site-packages/appium/webdriver/webdriver.py" />
+    <entry file="file://$PROJECT_DIR$/utils/hola_100test.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="360">
+          <caret line="12" column="47" selection-start-line="12" selection-start-column="35" selection-end-line="12" selection-end-column="47" />
+          <folding>
+            <element signature="e#14#42#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/utils/swipe.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="519">
+          <caret line="37" column="22" selection-start-line="37" selection-start-column="22" selection-end-line="37" selection-end-column="22" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/videoscreen_test.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="720">
+          <caret line="24" selection-start-line="24" selection-end-line="24" />
+          <folding>
+            <element signature="e#16#31#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/happycfc.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-930">
+          <caret line="2" column="13" selection-start-line="2" selection-start-column="5" selection-end-line="2" selection-end-column="13" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/utils/videoscreen.py">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="-1950">
+          <caret line="4" column="11" lean-forward="true" selection-start-line="4" selection-start-column="11" selection-end-line="4" selection-end-column="11" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

@@ -1,0 +1,1147 @@
+[2019-02-01 11:38:30,710] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 11:38:30,710] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 11:38:30,710] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 11:38:30,710] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 11:38:30,710] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 11:38:30,720] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 11:38:30,720] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 11:38:30,720] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 11:38:30,720] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 11:38:30,720] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 11:38:32,792] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:32,792] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:32,792] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:32,792] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:32,792] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:34,796] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:34,796] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:34,796] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:34,796] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:34,796] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:36,802] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4B00>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:36,802] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4B00>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:36,802] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4B00>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:36,802] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4B00>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:36,802] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005AB4B00>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 11:38:38,805] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 11:38:38,805] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 11:38:38,805] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 11:38:38,805] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 11:38:38,805] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,917] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004A0AF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:46:39,921] BasePage.py->find_element line:35 [INFO]异常原因 [ find_element() takes at most 3 arguments (40 given) ],id定位元素失败
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:50:00,500] BasePage.py->find_element line:34 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D8CF98> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 13:55:17,085] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F6DF98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 14:03:06,115] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004DC0F98> 页面中未能找到 (('id', 'com.happycfc.finance:id/navigation_mine'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,825] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,832] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:31,834] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,061] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005AA7A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:12:42,062] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,216] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,226] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:14:49,230] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,799] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000066B1390> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:15:02,815] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,227] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006AEA358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,236] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:17:07,240] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,841] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000057B3358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,864] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:07,869] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,279] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 (('id', 'com.happycfc.finance:id/login_phoneno_edittext'),) 元素
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,283] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:23:28,289] BasePage.py->send_keys line:57 [INFO]<Page.LoginPage.LoginPage object at 0x00000000057B3550> 页面中未能找到 ('id', 'com.happycfc.finance:id/login_phoneno_edittext') 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,365] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005572358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btn_mine_login'),) 元素
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:31:46,378] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,931] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005A04358> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,940] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:33:14,944] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,296] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005A04550> 页面中未能找到 (('id', 'com.happycfc.finance:id/custom_passwdBtn'),) 元素
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:34:14,302] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,765] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x00000000061E1A20> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,773] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:37:10,776] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,045] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,052] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:42:19,055] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,992] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006183B70> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:14,997] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:15,002] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,374] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000006183A58> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,382] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:43:32,387] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,538] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:42,542] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:44,562] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:46,576] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD97F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:52:48,589] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005FD9A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,575] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005FC53C8> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,584] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:54:21,588] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,858] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005FC55C0> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,865] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 15:55:15,868] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,167] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,174] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:06,177] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,404] BasePage.py->find_element line:35 [INFO]<Page.LoginPage.LoginPage object at 0x0000000005E7D668> 页面中未能找到 (('id', 'com.happycfc.finance:id/login'),) 元素
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,405] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:00:48,408] LoginPage.py->verify_page line:76 [INFO]页面跳转正常
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,940] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005E7D470> 页面中未能找到 (('id', 'com.happycfc.finance:id/btnRight'),) 元素
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,947] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:06,951] MyPage.py->verify_page line:39 [INFO]页面跳转正常
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,836] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 (('id', 'com.happycfc.finance:id/set_logout'),) 元素
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,844] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:01:25,848] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,806] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005E5FC18> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:02:00,826] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,286] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:47,292] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:49,309] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D4A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:14:51,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005C5D748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,308] BasePage.py->find_element line:35 [INFO]<Page.SetPage.SetPage object at 0x0000000005EF6C50> 页面中未能找到 ('id', 'com.happycfc.finance:id/set_logout') 元素
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,316] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:17:21,321] SetPage.py->verify_page line:47 [INFO]页面跳转正常
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,665] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:25,670] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:27,686] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9898>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:29,691] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9BE0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:31,698] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005BB9CF8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 16:33:33,707] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,598] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000526CEF0> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:15:57,602] MyPage.py->verify_login line:47 [INFO]跳转我的页面失败
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:16:02,392] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,640] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:57,644] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:22:59,661] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1828>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:01,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1B70>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:03,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054B1C88>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:23:05,687] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:26:21,573] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:01,875] LoginPage.py->verify_page line:76 [INFO]页面跳转失败
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,660] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005330FD0> 页面中未能找到 ('id', 'com.happycfc.finance:id/navigation_mine') 元素
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:30:32,661] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常
+[2019-02-01 17:33:14,082] SetPage.py->verify_page line:46 [INFO]页面跳转正常

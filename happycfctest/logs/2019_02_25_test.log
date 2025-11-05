@@ -1,0 +1,151 @@
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:01:27,743] driver.py->connect line:42 [ERROR]appium 启动失败
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,609] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000004A77828> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 16:59:02,644] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,095] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x000000000972DDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:02:10,101] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,905] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000005DDEDD8> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:10:22,911] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:31:50,872] LoginPage.py->verify_page line:77 [INFO]跳转登录页面失败
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,382] BasePage.py->find_element line:35 [INFO]<Page.MyPage.MyPage object at 0x0000000009666320> 页面中未能找到 ('id', 'com.happycfc.finance:id/btn_mine_login') 元素
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-02-25 17:55:40,388] BasePage.py->find_element line:36 [INFO]异常原因 [ Message: 
+ ],id定位元素失败

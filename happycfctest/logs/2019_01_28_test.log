@@ -1,0 +1,893 @@
+[2019-01-28 09:44:22,806] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:44:22,806] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:44:22,806] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:44:22,806] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:44:22,806] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:29,730] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:29,730] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:29,730] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:29,730] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:29,730] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:48:57,598] BasePage.py->find_id line:32 [INFO]异常原因 [ find_element_by_id() takes exactly 2 arguments (47 given) ],id定位元素失败
+[2019-01-28 09:57:32,438] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:57:32,438] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:57:32,438] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:57:32,438] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:57:32,438] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 09:58:15,311] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:01:48,085] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:01:48,085] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:01:48,085] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:01:48,085] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:01:48,085] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:04:22,765] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:04:22,765] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:04:22,765] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:04:22,765] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:04:22,765] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:06:28,292] BasePage.py->find_id line:33 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:09:30,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:09:30,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:09:30,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:09:30,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:09:30,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:11:44,648] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:11:44,648] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:11:44,648] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:11:44,648] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:11:44,648] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:17:15,770] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:17:15,770] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:17:15,770] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:17:15,770] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:17:15,770] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:26:14,619] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:26:14,619] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:26:14,619] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:26:14,619] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:26:14,619] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:14,562] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:14,562] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:14,562] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:14,562] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:14,562] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:28:45,694] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:29:19,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:36:35,003] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 10:36:35,003] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 10:36:35,003] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 10:36:35,003] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 10:36:35,003] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 10:36:35,005] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 10:36:35,005] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 10:36:35,005] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 10:36:35,005] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 10:36:35,005] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 10:36:37,020] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540EA20>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:37,020] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540EA20>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:37,020] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540EA20>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:37,020] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540EA20>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:37,020] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540EA20>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:39,026] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540ED30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:39,026] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540ED30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:39,026] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540ED30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:39,026] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540ED30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:36:39,026] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000540ED30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 10:38:20,555] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:38:20,555] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:38:20,555] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:38:20,555] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:38:20,555] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:16,165] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:16,165] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:16,165] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:16,165] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:16,165] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:53:58,857] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 10:58:13,536] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:58:13,536] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:58:13,536] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:58:13,536] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 10:58:13,536] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:21,923] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:21,923] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:21,923] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:21,923] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:21,923] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,710] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 15600000032 元素
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,711] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x000000000487CB38> 页面中未能找到 123asd 元素
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:33,713] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:05:34,217] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:23,243] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:15:23,243] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:15:23,243] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:15:23,243] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:15:23,243] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,438] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000053D0C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,440] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:15:35,951] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:16:57,855] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:16:57,855] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:16:57,855] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:16:57,855] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:16:57,855] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,155] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 15600000032 元素
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004AE3C18> 页面中未能找到 123asd 元素
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,157] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:17:10,686] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:20,503] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:20:20,503] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:20:20,503] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:20:20,503] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:20:20,503] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,772] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] LoginPage.py->set_username line:41 [INFO]用户名输入成功
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,776] BasePage.py->send_keys line:66 [INFO]<Page.LoginPage.LoginPage object at 0x00000000048D8C18> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:32,778] LoginPage.py->set_password line:46 [INFO]密码输入成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:20:33,247] LoginPage.py->click_sign line:50 [INFO]点击登录按钮成功
+[2019-01-28 11:29:59,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:29:59,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:29:59,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:29:59,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:29:59,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,789] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,792] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,793] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:11,796] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,936] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x000000000517BB00> 页面中未能找到 ('com.happycfc.finance.login:id/login',) 元素
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:30:42,937] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:37:35,280] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 11:37:35,280] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 11:37:35,280] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 11:37:35,280] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 11:37:35,280] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 11:37:35,282] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 11:37:35,282] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 11:37:35,282] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 11:37:35,282] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 11:37:35,282] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 11:37:37,296] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266908>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:37,296] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266908>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:37,296] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266908>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:37,296] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266908>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:37,296] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266908>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:39,303] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266C18>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:39,303] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266C18>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:39,303] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266C18>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:39,303] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266C18>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:39,303] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266C18>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:41,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266D30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:41,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266D30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:41,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266D30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:41,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266D30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:41,315] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005266D30>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 11:37:43,328] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 11:37:43,328] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 11:37:43,328] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 11:37:43,328] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 11:37:43,328] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 11:38:58,072] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:38:58,072] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:38:58,072] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:38:58,072] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:38:58,072] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,164] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_phoneno_edittext 元素
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,165] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x00000000041A7320> 页面中未能找到 com.happycfc.finance.login:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,167] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:39:10,657] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:07,766] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:43:07,766] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:43:07,766] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:43:07,766] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:43:07,766] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,951] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004D47320> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:19,953] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:43:20,434] LoginPage.py->click_sign line:48 [INFO]点击登录按钮成功
+[2019-01-28 11:45:34,908] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:45:34,908] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:45:34,908] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:45:34,908] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:45:34,908] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:47:18,529] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:47:18,529] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:47:18,529] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:47:18,529] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:47:18,529] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:49:51,861] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:49:51,861] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:49:51,861] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:49:51,861] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:49:51,861] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,980] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_phoneno_edittext 元素
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,983] LoginPage.py->set_username line:39 [INFO]用户名输入成功
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,986] BasePage.py->send_keys line:68 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 com.happycfc.finance:id/login_custom_passwd_edittext 元素
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:11,989] LoginPage.py->set_password line:44 [INFO]密码输入成功
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,529] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006244EF0> 页面中未能找到 ('com.happycfc.finance:id/login',) 元素
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 11:52:43,546] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 14:18:05,611] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 14:18:05,611] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 14:18:05,611] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 14:18:05,611] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 14:18:05,611] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 14:20:47,063] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:20:47,063] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:20:47,063] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:20:47,063] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:20:47,063] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:54:24,717] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:54:24,717] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:54:24,717] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:54:24,717] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 14:54:24,717] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:12:59,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:12:59,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:12:59,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:12:59,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:12:59,355] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:29:33,187] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:29:33,187] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:29:33,187] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:29:33,187] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:29:33,187] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:31:22,505] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:31:22,505] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:31:22,505] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:31:22,505] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:31:22,505] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:46:47,265] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:46:47,265] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:46:47,265] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:46:47,265] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:46:47,265] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:48:25,428] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:48:25,428] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:48:25,428] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:48:25,428] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:48:25,428] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 15:49:35,801] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:49:35,801] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:49:35,801] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:49:35,801] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:49:35,801] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:54:44,461] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:54:44,461] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:54:44,461] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:54:44,461] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:54:44,461] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:55:57,803] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:55:57,803] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:55:57,803] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:55:57,803] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:55:57,803] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,763] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x00000000055AD7B8> 页面中未能找到 ('com.happycfc.finance:id/navigation_mine',) 元素
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:56:29,766] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 15:59:26,168] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:59:26,168] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:59:26,168] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:59:26,168] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 15:59:26,168] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:00:57,573] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:00:57,573] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:00:57,573] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:00:57,573] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:00:57,573] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:14:08,618] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:14:08,618] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:14:08,618] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:14:08,618] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:14:08,618] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:16:53,075] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:16:53,075] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:16:53,075] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:16:53,075] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:16:53,075] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:18:50,255] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:18:50,255] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:18:50,255] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:18:50,255] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:18:50,255] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:21:12,104] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:21:12,104] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:21:12,104] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:21:12,104] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:21:12,104] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:38:09,828] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:38:09,828] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:38:09,828] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:38:09,828] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:38:09,828] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 16:40:07,007] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:40:07,007] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:40:07,007] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:40:07,007] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:40:07,007] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:01,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:01,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:01,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:01,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:01,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,319] BasePage.py->find_id line:33 [INFO]<Page.LoginPage.LoginPage object at 0x0000000006734780> 页面中未能找到 ('com.happycfc.finance:id/btn_mine_login',) 元素
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:42:40,322] BasePage.py->find_id line:34 [INFO]异常原因 [ Message: 
+ ],id定位元素失败
+[2019-01-28 16:46:45,871] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:46:45,871] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:46:45,871] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:46:45,871] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:46:45,871] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:47:58,022] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:47:58,022] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:47:58,022] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:47:58,022] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:47:58,022] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:49:26,131] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:49:26,131] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:49:26,131] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:49:26,131] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:49:26,131] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:51:20,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:51:20,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:51:20,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:51:20,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:51:20,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:53:35,611] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:53:35,611] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:53:35,611] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:53:35,611] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:53:35,611] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:55:36,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:55:36,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:55:36,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:55:36,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:55:36,418] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:57:21,599] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:57:21,599] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:57:21,599] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:57:21,599] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:57:21,599] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:58:51,565] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:58:51,565] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:58:51,565] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:58:51,565] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 16:58:51,565] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:00:43,993] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:00:43,993] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:00:43,993] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:00:43,993] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:00:43,993] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:08:07,808] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:08:07,808] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:08:07,808] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:08:07,808] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:08:07,808] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:16:35,190] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:16:35,190] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:16:35,190] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:16:35,190] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:16:35,190] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:36:23,288] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:36:23,288] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:36:23,288] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:36:23,288] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:36:23,288] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:39:59,187] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 17:39:59,187] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 17:39:59,187] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 17:39:59,187] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 17:39:59,187] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 17:39:59,194] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 17:39:59,194] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 17:39:59,194] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 17:39:59,194] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 17:39:59,194] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 17:40:01,213] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:01,213] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:01,213] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:01,213] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:01,213] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347588>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:03,217] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000063477F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:03,217] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000063477F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:03,217] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000063477F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:03,217] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000063477F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:03,217] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000063477F0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:05,223] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:05,223] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:05,223] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:05,223] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:05,223] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000006347A58>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 17:40:07,232] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 17:40:07,232] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 17:40:07,232] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 17:40:07,232] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 17:40:07,232] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 17:41:43,328] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:41:43,328] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:41:43,328] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:41:43,328] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 17:41:43,328] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:02,211] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:02,211] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:02,211] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:02,211] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:02,211] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:17,668] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', BadStatusLine("''",))': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:18,674] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054208D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:08:19,677] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000054206A0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/dd59a0d9-4c69-4295-b113-160c06cf9d8a
+[2019-01-28 18:26:33,131] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 18:26:33,131] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 18:26:33,131] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 18:26:33,131] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 18:26:33,131] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-28 18:26:33,134] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 18:26:33,134] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 18:26:33,134] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 18:26:33,134] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 18:26:33,134] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-28 18:26:35,148] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7AC8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:35,148] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7AC8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:35,148] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7AC8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:35,148] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7AC8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:35,148] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7AC8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:37,153] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7DD8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:37,153] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7DD8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:37,153] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7DD8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:37,153] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7DD8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:37,153] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7DD8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:39,155] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7EF0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:39,155] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7EF0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:39,155] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7EF0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:39,155] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7EF0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:39,155] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004DE7EF0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-28 18:26:41,158] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 18:26:41,158] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 18:26:41,158] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 18:26:41,158] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 18:26:41,158] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 18:28:17,558] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:28:17,558] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:28:17,558] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:28:17,558] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:28:17,558] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:29:56,740] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:29:56,740] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:29:56,740] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:29:56,740] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:29:56,740] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:19,854] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:20,857] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:30:21,861] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000000000491E6D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/8263f0ad-297e-41e2-b080-c595584e76ab
+[2019-01-28 18:39:42,713] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:39:42,713] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:39:42,713] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:39:42,713] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:39:42,713] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:58,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD8D0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:39:59,049] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:00,052] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EAD9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,056] BasePage.py->find_id line:36 [INFO]<Page.LoginPage.LoginPage object at 0x0000000004F17978> 页面中未能找到 ('com.happycfc.finance:id/login_phoneno_edittext',) 元素
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:01,085] BasePage.py->find_id line:37 [INFO]异常原因 [ HTTPConnectionPool(host=u'127.0.0.1', port=4723): Max retries exceeded with url: /wd/hub/session/775c528d-336a-454d-93be-214aa258b573/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004EADAC8>: Failed to establish a new connection: [Errno 10061] ',)) ],id定位元素失败
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:02,091] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91630>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:03,118] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004F91748>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:40:04,122] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000004FA04A8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/775c528d-336a-454d-93be-214aa258b573
+[2019-01-28 18:59:17,437] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:59:17,437] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:59:17,437] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:59:17,437] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:59:17,437] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:40,776] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130978>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:41,789] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005130550>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 18:59:42,793] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000051306D8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session/53e949f0-caec-4aca-ac91-42f4076853d2
+[2019-01-28 19:28:46,628] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:28:46,628] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:28:46,628] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:28:46,628] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:28:46,628] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:31:35,447] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:31:35,447] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:31:35,447] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:31:35,447] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-28 19:31:35,447] driver.py->connect line:40 [INFO]appium 启动失败

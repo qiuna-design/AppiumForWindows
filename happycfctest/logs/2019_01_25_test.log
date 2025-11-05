@@ -1,0 +1,260 @@
+[2019-01-25 11:26:41,607] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:26:41,607] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:26:41,607] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:26:41,607] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:26:41,607] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:26:41,609] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:26:41,609] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:26:41,609] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:26:41,609] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:26:41,609] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:36:24,940] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:36:24,940] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:36:24,940] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:36:24,940] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:36:24,940] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:36:24,943] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:36:24,943] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:36:24,943] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:36:24,943] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:36:24,943] BasePage.py->find_element line:32 [ERROR]异常原因 [ find_element_by_id() takes exactly 2 arguments (3 given) ]
+[2019-01-25 11:38:41,078] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:38:41,078] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:38:41,078] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:38:41,078] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:38:41,078] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:41:25,605] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:41:25,605] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:41:25,605] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:41:25,605] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:41:25,605] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:42:36,013] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 11:42:36,013] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 11:42:36,013] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 11:42:36,013] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 11:42:36,013] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 11:51:06,328] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:51:06,328] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:51:06,328] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:51:06,328] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:51:06,328] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:52:55,839] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:52:55,839] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:52:55,839] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:52:55,839] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 11:52:55,839] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:02:36,536] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:02:36,536] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:02:36,536] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:02:36,536] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:02:36,536] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:05:27,367] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: A session is either terminated or not started
+ ]
+[2019-01-25 14:05:27,367] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: A session is either terminated or not started
+ ]
+[2019-01-25 14:05:27,367] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: A session is either terminated or not started
+ ]
+[2019-01-25 14:05:27,367] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: A session is either terminated or not started
+ ]
+[2019-01-25 14:05:27,367] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: A session is either terminated or not started
+ ]
+[2019-01-25 14:11:00,302] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:11:00,302] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:11:00,302] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:11:00,302] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:11:00,302] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:16:07,329] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:16:07,329] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:16:07,329] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:16:07,329] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:16:07,329] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:17:52,938] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:17:52,938] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:17:52,938] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:17:52,938] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:17:52,938] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:22:19,466] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:22:19,466] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:22:19,466] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:22:19,466] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:22:19,466] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:22:19,469] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:22:19,469] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:22:19,469] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:22:19,469] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:22:19,469] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:22:21,486] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D0160>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:21,486] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D0160>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:21,486] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D0160>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:21,486] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D0160>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:21,486] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D0160>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:23,492] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D03C8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:23,492] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D03C8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:23,492] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D03C8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:23,492] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D03C8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:23,492] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D03C8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:25,497] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D04E0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:25,497] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D04E0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:25,497] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D04E0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:25,497] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D04E0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:25,497] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000000068D04E0>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:22:27,503] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-25 14:22:27,503] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-25 14:22:27,503] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-25 14:22:27,503] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-25 14:22:27,503] driver.py->connect line:39 [INFO]appium 启动失败
+[2019-01-25 14:25:01,875] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:25:01,875] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:25:01,875] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:25:01,875] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:25:01,875] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:27:59,502] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:27:59,502] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:27:59,502] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:27:59,502] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:27:59,502] driver.py->connect line:37 [INFO]appium 启动成功
+[2019-01-25 14:38:33,755] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:38:33,755] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:38:33,755] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:38:33,755] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:38:33,755] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 14:38:33,757] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:38:33,757] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:38:33,757] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:38:33,757] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:38:33,757] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 14:38:35,773] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411940>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:35,773] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411940>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:35,773] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411940>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:35,773] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411940>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:35,773] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411940>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:37,778] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411C50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:37,778] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411C50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:37,778] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411C50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:37,778] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411C50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:37,778] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411C50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:39,782] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411D68>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:39,782] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411D68>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:39,782] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411D68>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:39,782] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411D68>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:38:39,782] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005411D68>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 14:39:05,592] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:39:05,592] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:39:05,592] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:39:05,592] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:39:05,592] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:50:48,480] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:50:48,480] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:50:48,480] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:50:48,480] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:50:48,480] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:52:15,252] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 14:52:15,252] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 14:52:15,252] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 14:52:15,252] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 14:52:15,252] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 14:56:29,381] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:56:29,381] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:56:29,381] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:56:29,381] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 14:56:29,381] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:02:51,009] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 15:02:51,009] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 15:02:51,009] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 15:02:51,009] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 15:02:51,009] remote_connection.py->__init__ line:117 [INFO]Could not connect to port 4723 on host localhost
+[2019-01-25 15:02:51,019] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 15:02:51,019] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 15:02:51,019] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 15:02:51,019] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 15:02:51,019] remote_connection.py->__init__ line:136 [INFO]Could not get IP address for host: localhost
+[2019-01-25 15:02:53,040] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D780>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:53,040] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D780>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:53,040] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D780>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:53,040] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D780>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:53,040] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D780>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:55,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:55,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:55,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:55,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:55,046] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8D9E8>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:57,056] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8DC50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:57,056] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8DC50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:57,056] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8DC50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:57,056] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8DC50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:57,056] connectionpool.py->urlopen line:662 [WARNING]Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000000005A8DC50>: Failed to establish a new connection: [Errno 10061] ',)': /wd/hub/session
+[2019-01-25 15:02:59,069] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-25 15:02:59,069] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-25 15:02:59,069] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-25 15:02:59,069] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-25 15:02:59,069] driver.py->connect line:40 [INFO]appium 启动失败
+[2019-01-25 15:03:51,078] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:03:51,078] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:03:51,078] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:03:51,078] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:03:51,078] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:08:48,964] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:08:48,964] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:08:48,964] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:08:48,964] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:08:48,964] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:10:22,937] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:10:22,937] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:10:22,937] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:10:22,937] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 15:10:22,937] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 16:04:03,553] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:04:03,553] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:04:03,553] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:04:03,553] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:04:03,553] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:04:40,959] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 16:04:40,959] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 16:04:40,959] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 16:04:40,959] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 16:04:40,959] BasePage.py->find_element line:32 [ERROR]异常原因 [ Message: 
+ ]
+[2019-01-25 16:55:11,592] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:55:11,592] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:55:11,592] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:55:11,592] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:55:11,592] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:58:41,273] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:58:41,273] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:58:41,273] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:58:41,273] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 16:58:41,273] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:07:00,658] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:07:00,658] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:07:00,658] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:07:00,658] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:07:00,658] driver.py->connect line:39 [INFO]appium 启动成功
+[2019-01-25 17:56:01,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:56:01,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:56:01,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:56:01,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:56:01,970] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:57:58,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:57:58,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:57:58,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:57:58,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 17:57:58,763] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 18:00:53,404] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 18:00:53,404] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 18:00:53,404] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 18:00:53,404] driver.py->connect line:38 [INFO]appium 启动成功
+[2019-01-25 18:00:53,404] driver.py->connect line:38 [INFO]appium 启动成功
